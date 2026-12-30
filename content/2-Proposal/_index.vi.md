@@ -150,7 +150,7 @@ Chuẩn bị tài liệu mô tả và bàn giao kỹ thuật.
 
 ### 3. Kiến trúc giải pháp
 
-![Kiến trúc giải pháp PlavSky](/images/2-Proposal/solutionarchitecture.png)
+![Kiến trúc giải pháp PlavSky](../images/2-Proposal/solutionarchitecture.png)
 
 *Hình 3 – Luồng truy cập người dùng và triển khai của nhà phát triển (thiết kế tham chiếu).*
 
@@ -411,15 +411,15 @@ Bản xuất AWS Pricing Calculator ngày **30/12/2026** ước tính chi phí h
 
 Bản dự toán sử dụng khu vực Châu Á – Thái Bình Dương (Sydney), phù hợp với khu vực trong ảnh dự án.
 
-[Tải bản xuất AWS Pricing Calculator](/images/2-Proposal/estimation.pdf)
+[Tải bản xuất AWS Pricing Calculator](../images/2-Proposal/estimation.pdf)
 
 #### Hình ảnh bản dự toán
 
-![Bản dự toán AWS, trang 1](/images/2-Proposal/estimation-page-1.png)
+![Bản dự toán AWS, trang 1](../images/2-Proposal/estimation-page-1.png)
 
 *Hình 6.1 – Tổng quan chi phí và chi tiết dịch vụ AWS, trang 1.*
 
-![Bản dự toán AWS, trang 2](/images/2-Proposal/estimation-page-2.png)
+![Bản dự toán AWS, trang 2](../images/2-Proposal/estimation-page-2.png)
 
 *Hình 6.2 – Chi tiết SQS, EventBridge và ghi chú của bản dự toán, trang 2.*
 
@@ -491,3 +491,4 @@ Tích hợp AWS thực tế vẫn đang chờ môi trường Staging riêng.
 Bước tiếp theo là ưu tiên tích hợp dịch vụ AWS thực tế, xác minh và kiểm thử vận hành trước khi cân nhắc phát hành production.
 
 Dự án đề nghị được đánh giá kỹ thuật và hỗ trợ cung cấp AWS Staging để tiếp tục giai đoạn xác minh.
+

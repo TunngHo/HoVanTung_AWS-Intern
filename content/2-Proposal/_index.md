@@ -151,7 +151,7 @@ Develop declarative documentation and technical handovers.
 
 ### 3. Solution Architecture
 
-![PlavSky solution architecture](/images/2-Proposal/solutionarchitecture.png)
+![PlavSky solution architecture](../images/2-Proposal/solutionarchitecture.png)
 
 *Figure 3 – User access and developer deployment flows (reference design).*
 
@@ -412,15 +412,15 @@ The AWS Pricing Calculator export dated **30 December 2026** estimates PlavSky i
 
 The estimate uses Asia Pacific (Sydney), consistent with the region shown in the project screenshots.
 
-[Download the AWS Pricing Calculator export](/images/2-Proposal/estimation.pdf)
+[Download the AWS Pricing Calculator export](../images/2-Proposal/estimation.pdf)
 
 #### Estimate Screenshots
 
-![AWS estimate, page 1](/images/2-Proposal/estimation-page-1.png)
+![AWS estimate, page 1](../images/2-Proposal/estimation-page-1.png)
 
 *Figure 6.1 – AWS cost summary and service details, page 1.*
 
-![AWS estimate, page 2](/images/2-Proposal/estimation-page-2.png)
+![AWS estimate, page 2](../images/2-Proposal/estimation-page-2.png)
 
 *Figure 6.2 – SQS, EventBridge and estimate notes, page 2.*
 
