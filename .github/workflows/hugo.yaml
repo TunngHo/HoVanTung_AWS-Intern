@@ -101,7 +101,7 @@ jobs:
 
       - name: Build
         run: |
-          hugo build --gc --minify \
+          hugo --gc --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${{ runner.temp }}/.cache/hugo"
 
