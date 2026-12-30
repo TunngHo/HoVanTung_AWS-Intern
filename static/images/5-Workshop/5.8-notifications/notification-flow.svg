@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560"><rect width="1200" height="560" fill="#f2f6fb"/>
+<rect x="0" y="0" width="1200" height="80" rx="0" fill="#18283f"/>
+<text x="30" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">PlavSky | Assignment Notification Flow</text>
+<text x="30" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#c3d5ec">AWS reference architecture • asynchronous processing</text>
+<polyline points="280,180 335,180" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="335,180 323.0,175.0 323.0,185.0" fill="#506781"/>
+<polyline points="585,180 640,180" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="640,180 628.0,175.0 628.0,185.0" fill="#506781"/>
+<polyline points="890,180 945,180" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="945,180 933.0,175.0 933.0,185.0" fill="#506781"/>
+<polyline points="1070,242 1070,365 890,365" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="890,365 902.0,370.0 902.0,360.0" fill="#506781"/>
+<polyline points="640,365 585,365" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="585,365 597.0,370.0 597.0,360.0" fill="#506781"/>
+<polyline points="335,365 280,365" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="280,365 292.0,370.0 292.0,360.0" fill="#506781"/>
+<rect x="30" y="118" width="250" height="125" rx="14" fill="#cbd7e6"/>
+<rect x="31" y="119" width="248" height="123" rx="13" fill="#ffffff"/>
+<rect x="31" y="132" width="5" height="97" rx="2" fill="#167a87"/>
+<text x="47" y="150" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Teacher</text>
+<text x="47" y="178" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Publishes an assignment</text>
+<text x="47" y="199" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">to a classroom.</text>
+<rect x="335" y="118" width="250" height="125" rx="14" fill="#cbd7e6"/>
+<rect x="336" y="119" width="248" height="123" rx="13" fill="#ffffff"/>
+<rect x="336" y="132" width="5" height="97" rx="2" fill="#b36a1d"/>
+<text x="352" y="150" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Backend Lambda</text>
+<text x="352" y="178" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Records assignment</text>
+<text x="352" y="199" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">and outbox work.</text>
+<rect x="640" y="118" width="250" height="125" rx="14" fill="#cbd7e6"/>
+<rect x="641" y="119" width="248" height="123" rx="13" fill="#ffffff"/>
+<rect x="641" y="132" width="5" height="97" rx="2" fill="#3869ad"/>
+<text x="657" y="150" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">DynamoDB</text>
+<text x="657" y="178" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Stores the notification</text>
+<text x="657" y="199" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">outbox record.</text>
+<rect x="945" y="118" width="250" height="125" rx="14" fill="#cbd7e6"/>
+<rect x="946" y="119" width="248" height="123" rx="13" fill="#ffffff"/>
+<rect x="946" y="132" width="5" height="97" rx="2" fill="#7051b5"/>
+<text x="962" y="150" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">EventBridge</text>
+<text x="962" y="178" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Scheduled trigger for</text>
+<text x="962" y="199" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">outbox processing.</text>
+<rect x="640" y="303" width="250" height="125" rx="14" fill="#cbd7e6"/>
+<rect x="641" y="304" width="248" height="123" rx="13" fill="#ffffff"/>
+<rect x="641" y="317" width="5" height="97" rx="2" fill="#7051b5"/>
+<text x="657" y="335" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Amazon SQS</text>
+<text x="657" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Queues notification</text>
+<text x="657" y="384" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">work messages.</text>
+<rect x="335" y="303" width="250" height="125" rx="14" fill="#cbd7e6"/>
+<rect x="336" y="304" width="248" height="123" rx="13" fill="#ffffff"/>
+<rect x="336" y="317" width="5" height="97" rx="2" fill="#b36a1d"/>
+<text x="352" y="335" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Notification worker</text>
+<text x="352" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Processes messages and</text>
+<text x="352" y="384" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">creates notifications.</text>
+<rect x="30" y="303" width="250" height="125" rx="14" fill="#cbd7e6"/>
+<rect x="31" y="304" width="248" height="123" rx="13" fill="#ffffff"/>
+<rect x="31" y="317" width="5" height="97" rx="2" fill="#167a87"/>
+<text x="47" y="335" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Student</text>
+<text x="47" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Opens PlavSky to view</text>
+<text x="47" y="384" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">the notification.</text>
+<text x="918" y="289" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#506781">Schedule</text>
+<text x="30" y="477" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#18283f">The worker saves notifications for relevant students in DynamoDB.</text>
+<text x="30" y="521" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#526780">Reference flow. EventBridge scheduling is pending staging verification.</text>
+</svg>

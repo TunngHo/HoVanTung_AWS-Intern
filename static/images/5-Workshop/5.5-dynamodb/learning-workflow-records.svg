@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570"><rect width="1200" height="570" fill="#f2f6fb"/>
+<rect x="0" y="0" width="1200" height="80" rx="0" fill="#18283f"/>
+<text x="30" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#ffffff">PlavSky | Learning workflow records</text>
+<text x="30" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#c3d5ec">Conceptual data relationships</text>
+<polyline points="300,190 345,190 345,355 385,355" fill="none" stroke="#58708c" stroke-width="3"/>
+<polygon points="385,355 373.0,350.0 373.0,360.0" fill="#58708c"/>
+<polyline points="520,235 520,303" fill="none" stroke="#58708c" stroke-width="3"/>
+<polygon points="520,303 525.0,291.0 515.0,291.0" fill="#58708c"/>
+<polyline points="655,190 850,190" fill="none" stroke="#58708c" stroke-width="3"/>
+<polygon points="850,190 838.0,185.0 838.0,195.0" fill="#58708c"/>
+<polyline points="985,235 985,303" fill="none" stroke="#58708c" stroke-width="3"/>
+<polygon points="985,303 990.0,291.0 980.0,291.0" fill="#58708c"/>
+<text x="115" y="270" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4b6079">Student reference</text>
+<text x="532" y="276" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4b6079">Class membership</text>
+<text x="708" y="176" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4b6079">Contains</text>
+<text x="997" y="276" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4b6079">Receives</text>
+<rect x="30" y="140" width="270" height="105" rx="14" fill="#d1dce9"/>
+<rect x="31" y="141" width="268" height="103" rx="13" fill="#ffffff"/>
+<rect x="31" y="153" width="5" height="79" rx="2" fill="#167a87"/>
+<text x="48" y="171" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#18283f">Account</text>
+<text x="48" y="198" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Student or Teacher</text>
+<text x="48" y="219" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Display information</text>
+<rect x="385" y="130" width="270" height="105" rx="14" fill="#d1dce9"/>
+<rect x="386" y="131" width="268" height="103" rx="13" fill="#ffffff"/>
+<rect x="386" y="143" width="5" height="79" rx="2" fill="#7051b5"/>
+<text x="403" y="161" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#18283f">Classroom</text>
+<text x="403" y="188" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Class details</text>
+<text x="403" y="209" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Teacher reference</text>
+<rect x="850" y="130" width="270" height="105" rx="14" fill="#d1dce9"/>
+<rect x="851" y="131" width="268" height="103" rx="13" fill="#ffffff"/>
+<rect x="851" y="143" width="5" height="79" rx="2" fill="#b36a1d"/>
+<text x="868" y="161" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#18283f">Assignment</text>
+<text x="868" y="188" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Target classroom</text>
+<text x="868" y="209" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Content and questions</text>
+<rect x="385" y="303" width="270" height="105" rx="14" fill="#d1dce9"/>
+<rect x="386" y="304" width="268" height="103" rx="13" fill="#ffffff"/>
+<rect x="386" y="316" width="5" height="79" rx="2" fill="#3869ad"/>
+<text x="403" y="334" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#18283f">Membership</text>
+<text x="403" y="361" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Student reference</text>
+<text x="403" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Classroom reference</text>
+<rect x="850" y="303" width="270" height="105" rx="14" fill="#d1dce9"/>
+<rect x="851" y="304" width="268" height="103" rx="13" fill="#ffffff"/>
+<rect x="851" y="316" width="5" height="79" rx="2" fill="#ad397e"/>
+<text x="868" y="334" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#18283f">Submission</text>
+<text x="868" y="361" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Student reference</text>
+<text x="868" y="382" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Answers and grading status</text>
+<text x="30" y="510" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#18283f">A submission belongs to an assignment and a student account.</text>
+<text x="30" y="542" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#526780">Reference model: relationships are simplified for the learning workflow.</text>
+</svg>

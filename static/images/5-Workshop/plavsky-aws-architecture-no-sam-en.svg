@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<rect width="100%" height="100%" fill="#f4f7fb" />
+<rect x="0" y="0" width="1440" height="110" rx="0" fill="#14243a" stroke="none" />
+<text x="38" y="49" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#ffffff">PlavSky  |  AWS Serverless Architecture</text>
+<text x="40" y="81" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#c3d5ec">Reference architecture • Coding and computer science learning platform</text>
+<rect x="30" y="130" width="1380" height="525" rx="18" fill="#ffffff" stroke="#d1dce9" />
+<text x="52" y="164" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#526780">MAIN FLOW</text>
+<text x="52" y="194" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#18283f">Frontend delivery and request processing</text>
+<polyline points="380,285 515,285" fill="none" stroke="#506781" stroke-width="2.5" stroke-linejoin="round" />
+<polygon points="515.0,285.0 503.0,280.0 503.0,290.0" fill="#506781" />
+<polyline points="785,285 1000,285" fill="none" stroke="#506781" stroke-width="2.5" stroke-linejoin="round" />
+<polygon points="1000.0,285.0 988.0,280.0 988.0,290.0" fill="#506781" />
+<polyline points="245,335 245,441" fill="none" stroke="#506781" stroke-width="2.5" stroke-linejoin="round" />
+<polygon points="245.0,441.0 250.0,429.0 240.0,429.0" fill="#506781" />
+<polyline points="380,285 418,285 418,492 515,492" fill="none" stroke="#506781" stroke-width="2.5" stroke-linejoin="round" />
+<polygon points="515.0,492.0 503.0,487.0 503.0,497.0" fill="#506781" />
+<polyline points="785,492 855,492" fill="none" stroke="#506781" stroke-width="2.5" stroke-linejoin="round" />
+<polygon points="855.0,492.0 843.0,487.0 843.0,497.0" fill="#506781" />
+<polyline points="1125,492 1165,492" fill="none" stroke="#506781" stroke-width="2.5" stroke-linejoin="round" />
+<polygon points="1165.0,492.0 1153.0,487.0 1153.0,497.0" fill="#506781" />
+<text x="403" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#506781">Web</text>
+<text x="848" y="271" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#506781">Static files</text>
+<text x="256" y="397" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#506781">Sign-in</text>
+<text x="429" y="461" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#506781">API</text>
+<text x="795" y="478" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#506781">Invoke</text>
+<text x="1129" y="478" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#506781">Data</text>
+<rect x="110" y="235" width="270" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="124" y="255" width="52" height="60" rx="10" fill="#167a87" stroke="none" />
+<text x="132" y="291" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">UI</text>
+<text x="188" y="274" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Browser</text>
+<text x="188" y="301" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">React SPA</text>
+<rect x="515" y="235" width="270" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="529" y="255" width="52" height="60" rx="10" fill="#7051b5" stroke="none" />
+<text x="537" y="291" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">CF</text>
+<text x="593" y="274" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">CloudFront</text>
+<text x="593" y="301" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Web delivery</text>
+<rect x="1000" y="235" width="300" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="1014" y="255" width="52" height="60" rx="10" fill="#39833e" stroke="none" />
+<text x="1022" y="291" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">S3</text>
+<text x="1078" y="274" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Amazon S3</text>
+<text x="1078" y="301" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Frontend assets</text>
+<rect x="110" y="441" width="270" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="124" y="461" width="52" height="60" rx="10" fill="#b64c73" stroke="none" />
+<text x="132" y="497" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">CO</text>
+<text x="188" y="480" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Cognito</text>
+<text x="188" y="507" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Sign-in</text>
+<rect x="515" y="442" width="270" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="529" y="462" width="52" height="60" rx="10" fill="#7950bd" stroke="none" />
+<text x="537" y="498" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">AP</text>
+<text x="593" y="481" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">API Gateway</text>
+<text x="593" y="508" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">HTTP API</text>
+<rect x="855" y="442" width="270" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="869" y="462" width="52" height="60" rx="10" fill="#c46b13" stroke="none" />
+<text x="877" y="498" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">L</text>
+<text x="933" y="481" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">AWS Lambda</text>
+<text x="933" y="508" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Business logic</text>
+<rect x="1165" y="442" width="225" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="1179" y="462" width="52" height="60" rx="10" fill="#3869ad" stroke="none" />
+<text x="1187" y="498" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">DB</text>
+<text x="1243" y="481" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">DynamoDB</text>
+<text x="1243" y="508" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Data</text>
+<text x="54" y="627" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#526780">Browser API requests are shown separately from static file delivery.</text>
+<rect x="30" y="676" width="1380" height="237" rx="18" fill="#ffffff" stroke="#d1dce9" />
+<text x="52" y="711" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#526780">SUPPORTING COMPONENTS</text>
+<text x="52" y="738" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Monitoring and supporting components</text>
+<rect x="90.0" y="757" width="260" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="104.0" y="777" width="52" height="60" rx="10" fill="#ad397e" stroke="none" />
+<text x="112.0" y="813" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">CW</text>
+<text x="168.0" y="796" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">CloudWatch</text>
+<text x="168.0" y="823" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Logs and monitoring</text>
+<rect x="410.0" y="757" width="242" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="424.0" y="777" width="52" height="60" rx="10" fill="#7950bd" stroke="none" />
+<text x="432.0" y="813" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Q</text>
+<text x="488.0" y="796" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">SQS</text>
+<text x="488.0" y="823" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Queue</text>
+<rect x="730.0" y="757" width="266" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="744.0" y="777" width="52" height="60" rx="10" fill="#7950bd" stroke="none" />
+<text x="752.0" y="813" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">EB</text>
+<text x="808.0" y="796" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">EventBridge</text>
+<text x="808.0" y="823" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Events</text>
+<rect x="1050.0" y="757" width="244" height="100" rx="14" fill="#ffffff" stroke="#d1dce9" />
+<rect x="1064.0" y="777" width="52" height="60" rx="10" fill="#508339" stroke="none" />
+<text x="1072.0" y="813" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">IM</text>
+<text x="1128.0" y="796" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">AWS IAM</text>
+<text x="1128.0" y="823" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#4d6077">Roles and permissions</text>
+<text x="38" y="943" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#526780">Based on project documentation. Verify hosting and event flows against the deployed environment.</text>
+</svg>

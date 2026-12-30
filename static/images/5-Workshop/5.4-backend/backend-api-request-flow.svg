@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480"><rect width="1200" height="480" fill="#f2f6fb"/>
+<rect x="0" y="0" width="1200" height="80" rx="0" fill="#18283f"/>
+<text x="30" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">PlavSky | Backend API Request Flow</text>
+<text x="30" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#c3d5ec">Example: a student submits an assignment</text>
+<polyline points="270,200 330,200" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="330,200 318.0,195.0 318.0,205.0" fill="#506781"/>
+<polyline points="570,200 630,200" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="630,200 618.0,195.0 618.0,205.0" fill="#506781"/>
+<polyline points="870,200 930,200" fill="none" stroke="#506781" stroke-width="3"/>
+<polygon points="930,200 918.0,195.0 918.0,205.0" fill="#506781"/>
+<rect x="30" y="130" width="240" height="142" rx="14" fill="#cbd7e6"/>
+<rect x="31" y="131" width="238" height="140" rx="13" fill="#ffffff"/>
+<rect x="45" y="143" width="38" height="30" rx="8" fill="#167a87"/>
+<text x="53" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">01</text>
+<text x="45" y="203" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">React frontend</text>
+<text x="45" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Student submits</text>
+<text x="45" y="253" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">assignment answers.</text>
+<rect x="330" y="130" width="240" height="142" rx="14" fill="#cbd7e6"/>
+<rect x="331" y="131" width="238" height="140" rx="13" fill="#ffffff"/>
+<rect x="345" y="143" width="38" height="30" rx="8" fill="#7051b5"/>
+<text x="353" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">02</text>
+<text x="345" y="203" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">API Gateway</text>
+<text x="345" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Receives the</text>
+<text x="345" y="253" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">HTTP request.</text>
+<rect x="630" y="130" width="240" height="142" rx="14" fill="#cbd7e6"/>
+<rect x="631" y="131" width="238" height="140" rx="13" fill="#ffffff"/>
+<rect x="645" y="143" width="38" height="30" rx="8" fill="#b36a1d"/>
+<text x="653" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">03</text>
+<text x="645" y="203" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">AWS Lambda</text>
+<text x="645" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Processes the</text>
+<text x="645" y="253" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">submission.</text>
+<rect x="930" y="130" width="240" height="142" rx="14" fill="#cbd7e6"/>
+<rect x="931" y="131" width="238" height="140" rx="13" fill="#ffffff"/>
+<rect x="945" y="143" width="38" height="30" rx="8" fill="#3869ad"/>
+<text x="953" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">04</text>
+<text x="945" y="203" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">DynamoDB</text>
+<text x="945" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">Stores the</text>
+<text x="945" y="253" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#4b6079">submission record.</text>
+<polyline points="1050,272 1050,330 150,330 150,272" fill="none" stroke="#167a87" stroke-width="3"/>
+<polygon points="150,272 145.0,284.0 155.0,284.0" fill="#167a87"/>
+<text x="388" y="319" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#167a87">Response returns through Lambda and API Gateway</text>
+<text x="30" y="398" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#18283f">The frontend displays the submission result to the student.</text>
+<text x="30" y="447" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#526780">Reference flow • AWS mode</text>
+</svg>

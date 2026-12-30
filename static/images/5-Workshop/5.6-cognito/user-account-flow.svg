@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="375" viewBox="0 0 1200 375"><rect width="1200" height="375" fill="#f2f6fb"/>
+<rect x="0" y="0" width="1200" height="80" rx="0" fill="#18283f"/>
+<text x="30" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">PlavSky | User account experience with Cognito</text>
+<text x="30" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#c3d5ec">AWS mode - conceptual user journey</text>
+<rect x="30" y="115" width="240" height="210" rx="15" fill="#d1dce9"/>
+<rect x="31" y="116" width="238" height="208" rx="14" fill="#ffffff"/>
+<rect x="46" y="132" width="42" height="35" rx="9" fill="#167a87"/>
+<text x="56" y="156" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">01</text>
+<text x="46" y="205" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">Open PlavSky</text>
+<text x="46" y="244" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">User opens the</text>
+<text x="46" y="267" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">sign-in page.</text>
+<polyline points="278,220 321,220" fill="none" stroke="#58708c" stroke-width="3"/>
+<polyline points="313,213 321,220 313,227" fill="none" stroke="#58708c" stroke-width="3"/>
+<rect x="330" y="115" width="240" height="210" rx="15" fill="#d1dce9"/>
+<rect x="331" y="116" width="238" height="208" rx="14" fill="#ffffff"/>
+<rect x="346" y="132" width="42" height="35" rx="9" fill="#7051b5"/>
+<text x="356" y="156" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">02</text>
+<text x="346" y="205" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">Cognito</text>
+<text x="346" y="244" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">User signs in</text>
+<text x="346" y="267" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">to PlavSky.</text>
+<polyline points="578,220 621,220" fill="none" stroke="#58708c" stroke-width="3"/>
+<polyline points="613,213 621,220 613,227" fill="none" stroke="#58708c" stroke-width="3"/>
+<rect x="630" y="115" width="240" height="210" rx="15" fill="#d1dce9"/>
+<rect x="631" y="116" width="238" height="208" rx="14" fill="#ffffff"/>
+<rect x="646" y="132" width="42" height="35" rx="9" fill="#b36a1d"/>
+<text x="656" y="156" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">03</text>
+<text x="646" y="205" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">User profile</text>
+<text x="646" y="244" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">PlavSky loads the</text>
+<text x="646" y="267" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">user profile.</text>
+<polyline points="878,220 921,220" fill="none" stroke="#58708c" stroke-width="3"/>
+<polyline points="913,213 921,220 913,227" fill="none" stroke="#58708c" stroke-width="3"/>
+<rect x="930" y="115" width="240" height="210" rx="15" fill="#d1dce9"/>
+<rect x="931" y="116" width="238" height="208" rx="14" fill="#ffffff"/>
+<rect x="946" y="132" width="42" height="35" rx="9" fill="#3869ad"/>
+<text x="956" y="156" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">04</text>
+<text x="946" y="205" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#18283f">Role workspace</text>
+<text x="946" y="244" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">Student, Teacher,</text>
+<text x="946" y="267" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">Parent or Admin.</text>
+<text x="30" y="357" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#526780">The visible workspace depends on the user role.</text>
+</svg>

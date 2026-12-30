@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360"><rect width="1200" height="360" fill="#f3f6fb"/>
+<rect x="0" y="0" width="1200" height="70" rx="0" fill="#18283f" stroke="none"/>
+<text x="30" y="43" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#ffffff">PlavSky | Assignment notification flow</text>
+<rect x="30" y="107" width="240" height="215" rx="16" fill="#ffffff" stroke="#cbd7e6"/>
+<rect x="46" y="124" width="42" height="35" rx="9" fill="#167a87" stroke="none"/>
+<text x="56" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">01</text>
+<text x="46" y="197" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Teacher</text>
+<text x="46" y="236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">Publishes an assignment</text>
+<text x="46" y="260" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">to a classroom.</text>
+<polyline points="277,210 321,210" fill="none" stroke="#506781" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="313,203 321,210 313,217" fill="none" stroke="#506781" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="107" width="240" height="215" rx="16" fill="#ffffff" stroke="#cbd7e6"/>
+<rect x="346" y="124" width="42" height="35" rx="9" fill="#7051b5" stroke="none"/>
+<text x="356" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">02</text>
+<text x="346" y="197" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Backend</text>
+<text x="346" y="236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">Records notification</text>
+<text x="346" y="260" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">work for the assignment.</text>
+<polyline points="577,210 621,210" fill="none" stroke="#506781" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="613,203 621,210 613,217" fill="none" stroke="#506781" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="630" y="107" width="240" height="215" rx="16" fill="#ffffff" stroke="#cbd7e6"/>
+<rect x="646" y="124" width="42" height="35" rx="9" fill="#b36a1d" stroke="none"/>
+<text x="656" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">03</text>
+<text x="646" y="197" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Notification processor</text>
+<text x="646" y="236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">Distributes information</text>
+<text x="646" y="260" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">to relevant students.</text>
+<polyline points="877,210 921,210" fill="none" stroke="#506781" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="913,203 921,210 913,217" fill="none" stroke="#506781" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="930" y="107" width="240" height="215" rx="16" fill="#ffffff" stroke="#cbd7e6"/>
+<rect x="946" y="124" width="42" height="35" rx="9" fill="#3869ad" stroke="none"/>
+<text x="956" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">04</text>
+<text x="946" y="197" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#18283f">Student</text>
+<text x="946" y="236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">Opens the application</text>
+<text x="946" y="260" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#4b6079">to view notifications.</text>
+<text x="30" y="345" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#526780">Reference workflow</text>
+</svg>
