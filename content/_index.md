@@ -24,6 +24,8 @@ chapter: false
 
 &emsp; **Internship Duration:** From 16/10/2026 to 31/12/2026
 
+&emsp; **Team Member:** Ha Nguyen Quoc Trung, Nguyen Bao Minh
+
 ![alt text](f738eb10-2327-4198-9784-1ae0b4000368-1.jpg)
 
 ### Report Content

@@ -23,6 +23,8 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 16/10/2026 đến ngày 31/12/2026
 
+&emsp; **Team Member:** Hạ Nguyễn Quốc Trung, Nguyễn Bảo Minh
+
 ![alt text](f738eb10-2327-4198-9784-1ae0b4000368.jpg)
 
 
