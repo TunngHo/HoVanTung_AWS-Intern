@@ -24,13 +24,13 @@ npm run build
 
 ## Kiến trúc hosting tham chiếu
 
-![Kiến trúc hosting PlavSky](/images/5-Workshop/5.3-frontend/alo.png)
+{{< static-image src="images/5-Workshop/5.3-frontend/alo.png" alt="Kiến trúc hosting PlavSky" >}}
 
 *Hình 5.7.1. Kiến trúc hosting frontend dự kiến.*
 
 ## Luồng triển khai frontend
 
-![Luồng triển khai của nhà phát triển](/images/5-Workshop/5.7-hosting/developer.png)
+{{< static-image src="images/5-Workshop/5.7-hosting/developer.png" alt="Luồng triển khai của nhà phát triển" >}}
 
 *Hình 5.7.2. Luồng triển khai frontend dự kiến.*
 
@@ -38,7 +38,7 @@ Nhà phát triển cập nhật mã nguồn trong Git. Theo phương án dự ki
 
 ## Luồng yêu cầu từ trình duyệt
 
-![Luồng yêu cầu trình duyệt](/images/5-Workshop/5.7-hosting/browser.png)
+{{< static-image src="images/5-Workshop/5.7-hosting/browser.png" alt="Luồng yêu cầu trình duyệt" >}}
 
 *Hình 5.7.3. Luồng phân phối nội dung đến trình duyệt.*
 
@@ -49,3 +49,4 @@ Luồng này minh họa phân phối tệp frontend. Các yêu cầu dữ liệu
 ## Kết quả mong đợi
 
 Bản build tạo ra các tệp HTML, JavaScript và CSS. Khi có môi trường hosting tương ứng, người dùng có thể mở địa chỉ web và truy cập các trang PlavSky.
+

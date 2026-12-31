@@ -20,7 +20,7 @@ Amazon DynamoDB lưu dữ liệu cho chế độ AWS của PlavSky. Theo tài li
 | Bài tập | Nội dung, lớp nhận bài và câu hỏi. |
 | Bài nộp | Câu trả lời, trạng thái và kết quả chấm. |
 
-![PlavSky Learning Workflow](/images/5-Workshop/5.5-dynamodb/learningflow.png)
+{{< static-image src="images/5-Workshop/5.5-dynamodb/learningflow.png" alt="PlavSky Learning Workflow" >}}
 
 *Hình 5.5.1. Các bản ghi trong luồng học tập PlavSky.*
 
@@ -36,3 +36,4 @@ DynamoDB sử dụng khóa để xác định và truy xuất bản ghi. Mô hì
 ## Kết quả mong đợi
 
 Sơ đồ dữ liệu thể hiện được học sinh thuộc lớp nào, bài tập dành cho lớp nào và bài nộp gắn với học sinh nào.
+

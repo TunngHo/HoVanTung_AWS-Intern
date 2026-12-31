@@ -21,7 +21,7 @@ Amazon Cognito provides the sign-in experience in PlavSky AWS mode. After sign-i
 ## Observe the workflow
 In a provided test environment, sign in with an existing account. Record the role, dashboard and visible features. If another trial account is available, switch accounts to compare the two interfaces.
 
-![PlavSky user account flow](/images/5-Workshop/5.6-cognito/cognitoo.png)
+{{< static-image src="images/5-Workshop/5.6-cognito/cognitoo.png" alt="PlavSky user account flow" >}}
 *Figure 5.6.1. PlavSky user account experience with Cognito.*
 
 The diagram illustrates how users access their role-based workspaces in PlavSky when the application operates in AWS mode.
@@ -35,3 +35,4 @@ This flow provides a consistent entry point while presenting different features 
 ## Note
 
 Demo mode has a separate local account mechanism. Observing the Cognito flow requires a configured PlavSky AWS environment.
+

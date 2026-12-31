@@ -24,13 +24,13 @@ npm run build
 
 ## Reference hosting architecture
 
-![PlavSky hosting architecture](/images/5-Workshop/5.3-frontend/alo.png)
+{{< static-image src="images/5-Workshop/5.3-frontend/alo.png" alt="PlavSky hosting architecture" >}}
 
 *Figure 5.7.1. Proposed frontend hosting architecture.*
 
 ## Frontend deployment flow
 
-![Developer deployment flow](/images/5-Workshop/5.7-hosting/developer.png)
+{{< static-image src="images/5-Workshop/5.7-hosting/developer.png" alt="Developer deployment flow" >}}
 
 *Figure 5.7.2. Proposed frontend deployment flow.*
 
@@ -38,7 +38,7 @@ A developer updates the source code in Git. In the proposed workflow, a pipeline
 
 ## Browser content delivery flow
 
-![Browser request flow](/images/5-Workshop/5.7-hosting/browser.png)
+{{< static-image src="images/5-Workshop/5.7-hosting/browser.png" alt="Browser request flow" >}}
 
 *Figure 5.7.3. Browser content delivery flow.*
 
@@ -49,3 +49,4 @@ This flow describes frontend file delivery. Application data requests use the AP
 ## Expected result
 
 The build produces HTML, JavaScript and CSS files. With the corresponding hosting environment, users can open the web address and access PlavSky pages.
+

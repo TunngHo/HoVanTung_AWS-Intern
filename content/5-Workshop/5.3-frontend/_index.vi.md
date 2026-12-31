@@ -14,23 +14,23 @@ Frontend PlavSky là ứng dụng một trang sử dụng React, React Router v�
 
 `src/pages/` chứa các trang chức năng. Ví dụ dưới đây là một giao diện trang của PlavSky.
 
-![Ví dụ trang PlavSky](/images/5-Workshop/5.3-frontend/pagee.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/pagee.jpg" alt="Ví dụ trang PlavSky" >}}
 
 `src/components/` chứa các thành phần giao diện có thể dùng lại, chẳng hạn thành phần giao diện trợ lý Mejin.
 
-![Thành phần giao diện Mejin](/images/5-Workshop/5.3-frontend/compo.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/compo.jpg" alt="Thành phần giao diện Mejin" >}}
 
 `src/context/` quản lý trạng thái dùng chung.
 
-![Ví dụ trạng thái giao diện](/images/5-Workshop/5.3-frontend/contextt.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/contextt.jpg" alt="Ví dụ trạng thái giao diện" >}}
 
 `src/repositories/` và `src/services/` hỗ trợ trao đổi dữ liệu và API.
 
-![Ví dụ lớp trao đổi dữ liệu](/images/5-Workshop/5.3-frontend/apii.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/apii.jpg" alt="Ví dụ lớp trao đổi dữ liệu" >}}
 
 `src/App.jsx` khai báo các đường dẫn của ứng dụng.
 
-![Các route trong App.jsx](/images/5-Workshop/5.3-frontend/Apppp.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/Apppp.jpg" alt="Các route trong App.jsx" >}}
 
 ## Thực hành chạy giao diện
 
@@ -48,3 +48,4 @@ npm run dev
 ## Kết quả mong đợi
 
 Giao diện hiển thị các trang tương ứng. Chế độ demo lưu dữ liệu trên trình duyệt. Khi dùng chế độ AWS, ứng dụng trao đổi dữ liệu với backend đã được triển khai.
+

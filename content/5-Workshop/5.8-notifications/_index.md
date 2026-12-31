@@ -17,7 +17,7 @@ The PlavSky documentation describes asynchronous notifications for activities su
 2. The backend records notification work.
 3. A notification processor distributes information to the relevant students.
 4. Students open the application to view notifications.
-![PlavSky assignment notification flow](/images/5-Workshop/5.8-notifications/noti.drawio.png)
+{{< static-image src="images/5-Workshop/5.8-notifications/noti.drawio.png" alt="PlavSky assignment notification flow" >}}
 
 *Figure 5.8.1. PlavSky assignment notification processing flow.*
 
@@ -29,7 +29,7 @@ The scheduled trigger represents a planned processing step. It does not mean tha
 
 The source code includes `backend/src/notificationOutboxWorker.js` for outbox processing. The specific connections between event services should be checked against the deployed environment.
 
-![PlavSky assignment notification flow](/images/5-Workshop/5.8-notifications/noticode.jpg)
+{{< static-image src="images/5-Workshop/5.8-notifications/noticode.jpg" alt="PlavSky assignment notification flow" >}}
 
 *Figure 5.8.2. Source code assignment notification processing.*
 
@@ -40,3 +40,4 @@ In an environment with working notifications, publish a trial assignment, switch
 ## Expected result
 
 The assignment notification appears for the relevant student. In demo mode, the result reflects the demo data mechanism.
+

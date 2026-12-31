@@ -10,7 +10,7 @@ pre: " <b> 5.8. </b> "
 
 Tài liệu PlavSky mô tả cơ chế thông báo bất đồng bộ cho các hoạt động như xuất bản bài tập. Amazon SQS hỗ trợ hàng đợi xử lý công việc. Amazon EventBridge hỗ trợ trao đổi và điều phối sự kiện theo thiết kế kiến trúc.
 
-![PlavSky assignment notification flow](/images/5-Workshop/5.8-notifications/noti.drawio.png)
+{{< static-image src="images/5-Workshop/5.8-notifications/noti.drawio.png" alt="PlavSky assignment notification flow" >}}
 
 *Hình 5.8.1. Luồng xử lý thông báo bài tập của PlavSky.*
 
@@ -29,7 +29,7 @@ Mũi tên kích hoạt theo lịch biểu thị bước xử lý dự kiến. Dy
 
 Mã nguồn có `backend/src/notificationOutboxWorker.js` cho phần xử lý outbox. Cách kết nối cụ thể giữa các dịch vụ sự kiện cần đối chiếu với môi trường triển khai.
 
-![Mã xử lý thông báo bài tập](/images/5-Workshop/5.8-notifications/noticode.jpg)
+{{< static-image src="images/5-Workshop/5.8-notifications/noticode.jpg" alt="Mã xử lý thông báo bài tập" >}}
 
 *Hình 5.8.2. Mã nguồn xử lý thông báo bài tập.*
 
@@ -40,3 +40,4 @@ Trong môi trường có luồng thông báo hoạt động, xuất bản một 
 ## Kết quả mong đợi
 
 Thông báo bài tập xuất hiện cho học sinh liên quan. Nếu đang dùng demo, kết quả chỉ phản ánh cơ chế dữ liệu demo.
+

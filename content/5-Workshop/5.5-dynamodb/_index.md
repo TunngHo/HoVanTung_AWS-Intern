@@ -20,7 +20,7 @@ Amazon DynamoDB stores data for PlavSky AWS mode. The project documentation desc
 | Assignment | Content, target classroom and questions. |
 | Submission | Answers, status and grading results. |
 
-![PlavSky Learning Workflow](/images/5-Workshop/5.5-dynamodb/learningflow.png)
+{{< static-image src="images/5-Workshop/5.5-dynamodb/learningflow.png" alt="PlavSky Learning Workflow" >}}
 
 *Figure 5.5.1. PlavSky learning workflow records.*
 
@@ -46,3 +46,4 @@ DynamoDB uses keys to identify and retrieve records. The data model supports com
 ## Expected result
 
 The model shows which students belong to a classroom, which assignments target it and which student owns each submission.
+

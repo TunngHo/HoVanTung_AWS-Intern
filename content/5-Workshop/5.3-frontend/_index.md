@@ -14,24 +14,24 @@ The PlavSky frontend is a single-page application built with React, React Router
 
 `src/pages/` contains feature pages. The example below shows the Assignments interface, where students can view work from their classes.
 
-![PlavSky Assignments interface](/images/5-Workshop/5.3-frontend/pagee.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/pagee.jpg" alt="PlavSky Assignments interface" >}}
 
 
 - `src/components/` contains reusable interface components. The example below shows reusable AI chatbot manytime:
 
-![PlavSky Mejin interface](/images/5-Workshop/5.3-frontend/compo.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/compo.jpg" alt="PlavSky Mejin interface" >}}
 
 - `src/context/` manages shared state.
 
-![PlavSky Mejin interface](/images/5-Workshop/5.3-frontend/contextt.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/contextt.jpg" alt="PlavSky Mejin interface" >}}
 
 - `src/repositories/` and `src/services/` support data and API interactions.
 
-![PlavSky Mejin interface](/images/5-Workshop/5.3-frontend/apii.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/apii.jpg" alt="PlavSky Mejin interface" >}}
 
 - `src/App.jsx` defines application routes. The below show the route interface:
 
-![PlavSky App interface](/images/5-Workshop/5.3-frontend/Apppp.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/Apppp.jpg" alt="PlavSky App interface" >}}
 
 
 ## Run the interface
@@ -50,3 +50,4 @@ npm run dev
 ## Expected result
 
 The corresponding pages appear. Demo mode stores data in the browser. In AWS mode, the application exchanges data with the deployed backend.
+

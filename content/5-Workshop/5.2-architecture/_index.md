@@ -13,7 +13,7 @@ The reference architecture separates the web interface, business processing and 
 
 
 
-![PlavSky AWS reference architecture](/images/5-Workshop/5.3-frontend/AWS-Arrchitecture2.png)
+{{< static-image src="images/5-Workshop/5.3-frontend/AWS-Arrchitecture2.png" alt="PlavSky AWS reference architecture" >}}
 
 *Figure 5.2 – PlavSky AWS Serverless system architecture (reference design).*
 
@@ -40,7 +40,7 @@ These console screenshots illustrate the resources and states visible at the tim
 
 The stack resource list includes notification queues, a scheduled rule and an alarm. The visible entries show CREATE_COMPLETE.
 
-![CloudFormation stack resources](/images/5-Workshop/5.2-components/01-cloudformation.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/01-cloudformation.jpg" alt="CloudFormation stack resources" >}}
 
 *Figure 5.2.1 – CloudFormation stack resources.*
 
@@ -48,7 +48,7 @@ The stack resource list includes notification queues, a scheduled rule and an al
 
 The console displays the default event bus. This view does not show the notification schedule itself.
 
-![Amazon EventBridge](/images/5-Workshop/5.2-components/02-eventbridge.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/02-eventbridge.jpg" alt="Amazon EventBridge" >}}
 
 *Figure 5.2.2 – Amazon EventBridge.*
 
@@ -56,7 +56,7 @@ The console displays the default event bus. This view does not show the notifica
 
 The list shows the notification outbox queue and its dead-letter queue. Both display zero available messages at the time of capture.
 
-![Amazon SQS](/images/5-Workshop/5.2-components/03-sqs.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/03-sqs.jpg" alt="Amazon SQS" >}}
 
 *Figure 5.2.3 – Amazon SQS.*
 
@@ -64,7 +64,7 @@ The list shows the notification outbox queue and its dead-letter queue. Both dis
 
 The overview shows an SQS alarm in the OK state in the displayed time range.
 
-![Amazon CloudWatch](/images/5-Workshop/5.2-components/04-cloudwatch.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/04-cloudwatch.jpg" alt="Amazon CloudWatch" >}}
 
 *Figure 5.2.4 – Amazon CloudWatch.*
 
@@ -72,7 +72,7 @@ The overview shows an SQS alarm in the OK state in the displayed time range.
 
 The API list shows a regional HTTP API named plavsky003.
 
-![Amazon API Gateway](/images/5-Workshop/5.2-components/05-api-gateway.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/05-api-gateway.jpg" alt="Amazon API Gateway" >}}
 
 *Figure 5.2.5 – Amazon API Gateway.*
 
@@ -80,7 +80,7 @@ The API list shows a regional HTTP API named plavsky003.
 
 The regional dashboard shows two event functions and charts for errors, invocations and concurrent executions.
 
-![AWS Lambda dashboard](/images/5-Workshop/5.2-components/06-lambda-dashboard.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/06-lambda-dashboard.jpg" alt="AWS Lambda dashboard" >}}
 
 *Figure 5.2.6 – AWS Lambda dashboard.*
 
@@ -88,7 +88,7 @@ The regional dashboard shows two event functions and charts for errors, invocati
 
 The list identifies the PlavSky API function and the notification outbox worker function.
 
-![AWS Lambda functions](/images/5-Workshop/5.2-components/07-lambda-functions.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/07-lambda-functions.jpg" alt="AWS Lambda functions" >}}
 
 *Figure 5.2.7 – AWS Lambda functions.*
 
@@ -96,7 +96,7 @@ The list identifies the PlavSky API function and the notification outbox worker 
 
 The bucket list includes buckets with PlavSky frontend names and a SAM-managed bucket. The list alone does not establish which bucket serves the active site.
 
-![Amazon S3](/images/5-Workshop/5.2-components/08-s3.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/08-s3.jpg" alt="Amazon S3" >}}
 
 *Figure 5.2.8 – Amazon S3.*
 
@@ -104,7 +104,7 @@ The bucket list includes buckets with PlavSky frontend names and a SAM-managed b
 
 The distribution list shows one enabled distribution associated with the PlavSky hosting design.
 
-![Amazon CloudFront](/images/5-Workshop/5.2-components/09-cloudfront.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/09-cloudfront.jpg" alt="Amazon CloudFront" >}}
 
 *Figure 5.2.9 – Amazon CloudFront.*
 
@@ -112,7 +112,7 @@ The distribution list shows one enabled distribution associated with the PlavSky
 
 The table list shows four active tables, including accounts and records tables with PK and SK keys.
 
-![Amazon DynamoDB tables](/images/5-Workshop/5.2-components/10-dynamodb-tables.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/10-dynamodb-tables.jpg" alt="Amazon DynamoDB tables" >}}
 
 *Figure 5.2.10 – Amazon DynamoDB tables.*
 
@@ -120,7 +120,7 @@ The table list shows four active tables, including accounts and records tables w
 
 The regional summary reports four tables and 18 indexes at the time of capture.
 
-![Amazon DynamoDB dashboard](/images/5-Workshop/5.2-components/11-dynamodb-dashboard.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/11-dynamodb-dashboard.jpg" alt="Amazon DynamoDB dashboard" >}}
 
 *Figure 5.2.11 – Amazon DynamoDB dashboard.*
 
@@ -128,7 +128,7 @@ The regional summary reports four tables and 18 indexes at the time of capture.
 
 The console displays the IAM user list. Identifying details have been obscured in this report image.
 
-![AWS IAM console](/images/5-Workshop/5.2-components/12-iam.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/12-iam.jpg" alt="AWS IAM console" >}}
 
 *Figure 5.2.12 – AWS IAM console.*
 
@@ -136,7 +136,7 @@ The console displays the IAM user list. Identifying details have been obscured i
 
 The PlavSkyUsers pool shows six user entries with different confirmation and account statuses. Personal identifiers have been obscured.
 
-![Amazon Cognito](/images/5-Workshop/5.2-components/13-cognito.jpg)
+{{< static-image src="images/5-Workshop/5.2-components/13-cognito.jpg" alt="Amazon Cognito" >}}
 
 *Figure 5.2.13 – Amazon Cognito.*
 
@@ -148,3 +148,4 @@ The PlavSkyUsers pool shows six user entries with different confirmation and acc
 4. The interface displays the response. The teacher can open the submission list for review.
 
 This is a reference architecture. Frontend delivery and event flows should be checked against the deployed AWS environment.
+

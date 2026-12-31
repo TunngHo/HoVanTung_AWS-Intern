@@ -17,7 +17,7 @@ In the AWS architecture, API Gateway exposes an HTTP API to the frontend. AWS La
 3. Lambda dispatches it to the relevant domain, such as classrooms or assignments.
 4. The domain reads or writes data and returns a response.
 
-![PlavSky Backend API Request Flow](/images/5-Workshop/5.4-backend/backendflow.png)
+{{< static-image src="images/5-Workshop/5.4-backend/backendflow.png" alt="PlavSky Backend API Request Flow" >}}
 
 *Figure 5.4.1. PlavSky backend API request flow.*
 
@@ -35,10 +35,10 @@ When a teacher publishes an assignment, the backend processes classroom and ques
 Open `backend/src/domains/` and locate assignment-related functionality. Compare it with `AssignmentPages.jsx` in the frontend to identify user input and displayed results.
 
 `backend/src/domains/`:
-![PlavSky Assignments interface](/images/5-Workshop/5.3-frontend/domainn.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/domainn.jpg" alt="PlavSky Assignments interface" >}}
 
 `AssignmentPages.jsx`:
-![PlavSky Assignments interface](/images/5-Workshop/5.3-frontend/AssigmentPages.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/AssigmentPages.jpg" alt="PlavSky Assignments interface" >}}
 ## Describe infrastructure with AWS SAM
 
 The project includes a template at `backend/template.yaml`. AWS SAM describes serverless infrastructure as code and supports the build and deployment process. When reading the template, compare the Lambda, API and data components with the diagram in section 5.2.
@@ -48,3 +48,4 @@ Open the template and `backend/src/` to distinguish infrastructure definitions f
 ## Expected result
 
 Readers can identify the interface, API entry point and business processing in the assignment workflow.
+

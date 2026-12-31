@@ -17,7 +17,7 @@ Trong kiến trúc AWS, API Gateway cung cấp HTTP API cho frontend. AWS Lambda
 3. Lambda chuyển yêu cầu đến nhóm nghiệp vụ phù hợp, chẳng hạn lớp học hoặc bài tập.
 4. Nghiệp vụ đọc hoặc ghi dữ liệu rồi trả kết quả cho frontend.
 
-![PlavSky Backend API Request Flow](/images/5-Workshop/5.4-backend/backendflow.png)
+{{< static-image src="images/5-Workshop/5.4-backend/backendflow.png" alt="PlavSky Backend API Request Flow" >}}
 
 *Hình 5.4.1. Luồng yêu cầu API backend của PlavSky.*
 
@@ -37,11 +37,11 @@ Mở `backend/src/domains/` và tìm nhóm chức năng bài tập. So sánh v�
 
 `backend/src/domains/`
 
-![Thư mục nghiệp vụ backend](/images/5-Workshop/5.3-frontend/domainn.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/domainn.jpg" alt="Thư mục nghiệp vụ backend" >}}
 
 `AssignmentPages.jsx`
 
-![Giao diện Assignments](/images/5-Workshop/5.3-frontend/AssigmentPages.jpg)
+{{< static-image src="images/5-Workshop/5.3-frontend/AssigmentPages.jpg" alt="Giao diện Assignments" >}}
 
 ## Mô tả hạ tầng bằng AWS SAM
 
@@ -52,3 +52,4 @@ Trong workshop, mở template và thư mục `backend/src/` để phân biệt p
 ## Kết quả mong đợi
 
 Người đọc xác định được phần giao diện, điểm tiếp nhận API và nhóm xử lý nghiệp vụ trong luồng bài tập.
+

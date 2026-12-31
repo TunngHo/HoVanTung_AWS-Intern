@@ -10,7 +10,7 @@ pre: " <b> 5.6. </b> "
 
 Amazon Cognito cung cấp trải nghiệm đăng nhập trong chế độ AWS của PlavSky. Sau khi đăng nhập, ứng dụng tải hồ sơ người dùng để hiển thị không gian phù hợp với vai trò Student, Teacher, Parent hoặc Admin.
 
-![PlavSky user account flow](/images/5-Workshop/5.6-cognito/cognitoo.png)
+{{< static-image src="images/5-Workshop/5.6-cognito/cognitoo.png" alt="PlavSky user account flow" >}}
 
 *Hình 5.6.1. Luồng trải nghiệm tài khoản PlavSky với Cognito.*
 
@@ -28,3 +28,4 @@ Trong môi trường thử nghiệm đã được cung cấp, đăng nhập bằ
 ## Lưu ý
 
 Bản demo có cơ chế tài khoản cục bộ riêng. Muốn quan sát luồng Cognito cần dùng môi trường AWS đã được cấu hình cho PlavSky.
+
